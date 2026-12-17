@@ -1,7 +1,3 @@
-![wakatime](https://wakatime.com/badge/user/318dc0a9-0883-4ee0-bfd5-32e23768c057.svg)
-![WakaTime Languages](https://wakatime.com/share/@318dc0a9-0883-4ee0-bfd5-32e23768c057/0a81c7ae-bfb4-4d2d-9ed2-738a9efd3765.svg)
-# Hey, I'm Mario Furlan 👋
-
 > Turning caffeine into code and exceptions into experience.
 
 Multiplatform Application Development student based in Pamplona, Spain 🇪🇸
@@ -90,7 +86,8 @@ public class Mario extends Developer {
 
 My coding activity, automatically tracked by WakaTime.
 
-<!-- PEGA AQUÍ TU BADGE Y GRÁFICA ACTUALES DE WAKATIME -->
+![wakatime](https://wakatime.com/badge/user/318dc0a9-0883-4ee0-bfd5-32e23768c057.svg)
+![WakaTime Languages](https://wakatime.com/share/@318dc0a9-0883-4ee0-bfd5-32e23768c057/0a81c7ae-bfb4-4d2d-9ed2-738a9efd3765.svg)
 
 ---
 
