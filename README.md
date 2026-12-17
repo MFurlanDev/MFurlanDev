@@ -1,6 +1,6 @@
 > Turning caffeine into code and exceptions into experience.
 
-Multiplatform Application Development student based in Pamplona, Spain 🇪🇸
+Multiplatform Application Development student based in Spain 🇪🇸
 
 Passionate about backend development, cybersecurity, Linux
 and understanding how things work under the hood.
@@ -14,7 +14,7 @@ Occasionally building things that exist outside a terminal.
 ```java
 public class Mario extends Developer {
 
-    String location = "Pamplona, Spain";
+    String location = "Spain";
     String education = "Multiplatform Application Development";
     String os = "Ubuntu";
     String fuel = "Caffeine";
@@ -24,8 +24,6 @@ public class Mario extends Developer {
         "Cybersecurity",
         "3D Printing",
         "Electronics",
-        "Punk Rock",
-        "Snowboarding"
     };
 
     boolean knowsEverything = false;
@@ -67,9 +65,7 @@ public class Mario extends Developer {
 | Project | Description | Status |
 |---------|-------------|--------|
 | FilamentoStudio | 3D printing business and management software | 🟢 Active |
-| FS Manager | Java-based business management application | 🟡 Development |
-| Equipment Manager | IT asset and device management system | 🟡 Design |
-| UrbanWorld | Urban art and music platform | 🟡 Development |
+| UrbanWorld | Urban art and music platform | 🟢 Active |
 
 ### `$ cat currently_learning.txt`
 
@@ -77,7 +73,7 @@ public class Mario extends Developer {
 - Database design and optimization
 - REST APIs and backend architecture
 - Linux system administration
-- Cybersecurity fundamentals
+- Cybersecurity 
 - Writing code my future self won't hate
 
 ---
@@ -98,7 +94,6 @@ My coding activity, automatically tracked by WakaTime.
 operating_system = Ubuntu
 preferred_language = Java
 music_volume = 100
-music_genre = Punk Rock / Metal
 caffeine_dependency = true
 
 [development]
@@ -106,11 +101,6 @@ bugs = undocumented_features
 debugging = enabled
 production_ready = hopefully
 works_on_my_machine = true
-
-[hardware]
-3d_printers = 2
-guitar = electric
-snowboard = ready
 
 [exceptions]
 NullPointerException = frequent
