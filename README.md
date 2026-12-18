@@ -1,4 +1,4 @@
-> Turning caffeine into code and exceptions into experience.
+ > Turning caffeine into code and exceptions into experience.
 
 Multiplatform Application Development student based in Spain 🇪🇸
 
